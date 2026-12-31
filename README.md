@@ -11,7 +11,7 @@ sudo python3 above4g.py status
 sudo python3 above4g.py apply --yes
 ```
 
-The second command is the almost one-step reapply after a CMOS clear. It accepts only the two reviewed configuration fingerprints. If already enabled in a recognized configuration, it does nothing. It does not reboot or flash firmware. Python 3 standard library and `/usr/bin/chattr` (Ubuntu e2fsprogs) are required; boot Linux in UEFI mode with efivarfs available. Keep a working display GPU and physical access available for recovery.
+The second command is the almost one-step reapply after a CMOS clear. It accepts only the three reviewed configuration fingerprints. If already enabled in a recognized configuration, it does nothing. It does not reboot or flash firmware. Python 3 standard library and `/usr/bin/chattr` (Ubuntu e2fsprogs) are required; boot Linux in UEFI mode with efivarfs available. Keep a working display GPU and physical access available for recovery.
 
 After successful readback, reboot with the GTX 950 still installed. Confirm Ubuntu boots and all RAM remains visible. Shut down and unplug power before adding one P100 alongside the display GPU; test the second separately. Provide airflow for the passive P100s and use the previously verified P100 power cabling. Then check:
 
@@ -40,7 +40,7 @@ The option existed in extracted Setup/IFR research but was not exposed in this b
 | Motherboard | Gigabyte GA-X99-SLI rev 1.0; Linux board_name `X99-SLI-CF` |
 | Chipset/socket | Intel X99 Express; LGA2011-3 |
 | Firmware | AMI UEFI DualBIOS, F23; previously reported date 06/07/2017 (date format unverified) |
-| CPU | Intel Core i7-5960X, 8 cores / 16 threads, 40 PCIe lanes |
+| CPU | Original: Intel Core i7-5960X, 8 cores / 16 threads; current: Intel Xeon E5-2698 v4, 20 cores / 40 threads; 40 PCIe lanes |
 | Memory | 8 x 16GB DDR4 UDIMMs, 128GB installed, about 125GiB usable |
 | DIMM ratings | 2 Corsair CMK32GX4M2B3200C16 modules rated 3200; other 6 reported by owner as 2666, exact part numbers unknown |
 | Current memory speed | 2133 MT/s; retain defaults while diagnosing GPUs |

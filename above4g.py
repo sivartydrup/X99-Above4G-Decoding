@@ -18,6 +18,8 @@ PROFILES = {
                  'a15fc11159e4c1456f32aaeffbff5174e011eb2cb009d5244165cfc3e8115b81'),
     'post-cmos-20261206': ('bc71b1aa665a988d7ad7ac99eb944fbc886ecd43993ca70a4b406548d87eab8f',
                           '8a2241fdfe3332879987aae3bbfc7493e2064e754953eb2414d2a5757411001b'),
+    'post-cmos-20261231-bdx': ('bc71b1aa665a988d7ad7ac99eb944fbc886ecd43993ca70a4b406548d87eab8f',
+                               '15886afd354286407e79e5f208735d710d14dbc14d2560c0372797e9989a8af5'),
 }
 
 def sha(data):
